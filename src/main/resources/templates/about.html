@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="eng">
+<head>
+    <meta charset="UTF-8">
+    <title>About Me</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+<div th:replace="fragments/header :: header"></div>
+<main class="container about-page">
+
+<!-- INTRO -->
+<section class="about-intro">
+    <h1>About Me</h1>
+    <p>
+        I’m <strong>Surekha Ponnala</strong>, a Java Backend Developer with
+        <strong>2+ years of professional experience</strong><br> building secure and
+        scalable enterprise applications using Spring Boot.
+    </p>
+    <p>
+        I enjoy designing REST APIs, working with databases, and implementing
+        authentication<br> & authorization using Spring Security and JWT.
+    </p>
+</section>
+
+    <section class="about-card">
+        <h2>Experience</h2>
+
+        <h3>Software Application Engineer</h3>
+        <span class="muted">2023 – Present | UFSS (Unisys Financial Service System)</span>
+
+        <p class="project-desc">
+            <strong>Project:</strong> UFSS is an enterprise-level banking application
+            designed to manage customer accounts, deposits, loans, and high-volume
+            financial transactions in a secure environment.
+        </p>
+        <div class="skill-tags">
+        <p class="exp-text">
+            I worked extensively on designing and developing <strong>RESTful APIs</strong>
+            using <strong>Java</strong> and <strong>Spring Boot</strong>, focusing on
+            scalability, clean architecture, and maintainability.
+        </p>
+            <p class="exp-text">
+                I also optimized <strong>SQL queries</strong> and database interactions
+                to improve system performance and reliability, while working in
+                <strong>Agile teams</strong> and following clean coding practices.
+            </p>
+        <p class="exp-text">
+            Security was a key aspect of the application, where I implemented
+            <strong>authentication and authorization</strong> using
+            <strong>Spring Security</strong> with <strong>JWT</strong> to ensure secure
+            access control across services.
+        </p>
+
+        </div>
+    </section>
+
+
+<!-- SKILLS -->
+<section class="about-card">
+    <h2>Skills</h2>
+
+    <div class="skill-tags">
+        <span>Java</span>
+        <span>Spring Boot</span>
+        <span>Spring Security</span>
+        <span>REST APIs</span>
+        <span>JWT</span>
+        <span>MySQL</span>
+        <span>JUnit</span>
+        <span>Git</span>
+        <span>Maven</span>
+    </div>
+</section>
+
+<!-- EDUCATION -->
+<section class="about-card">
+    <h2>Education</h2>
+
+    <p>
+        <strong>Bachelor of Technology</strong><br>
+        Siddharth Institute of Engineering & Technology, Puttur<br>
+        <span class="muted">CGPA: 9.3</span>
+    </p>
+</section>
+
+</main>
+<div th:replace="fragments/footer :: footer"></div>
+</body>
+</html>
+<!--<!DOCTYPE html>-->
+<!--<html xmlns:th="http://www.thymeleaf.org" lang="en">-->
+<!--<head>-->
+<!--    <meta charset="UTF-8">-->
+<!--    <title>About Me</title>-->
+<!--    <link rel="stylesheet" th:href="@{/css/style.css}">-->
+<!--</head>-->
+<!--<body>-->
+<!--<div th:replace="~{fragments/header :: header}"></div>-->
+<!--<h1>About Me</h1>-->
+<!--<p>I am a Java developer learning Spring Boot.</p>-->
+<!--<div th:replace="~{fragments/footer :: footer}"></div>-->
+<!--</body>-->
+<!--</html>-->
+

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>my Portfolio</title>
+    <!-- Link CSS -->
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+<!-- Header -->
+<div th:replace="fragments/header :: header"></div>
+<main class="container">
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <h1>Hi, I'm  Surekha Ponnala</h1>
+        <h2>Software Application Engineer | Java Developer</h2>
+        <p>
+            Java Developer with 2+ years of experience in building secure and scalable
+            backend applications using Java, Spring Boot, REST APIs, and MySQL and Microservices.
+        </p>
+
+        <div class="hero-buttons">
+            <a th:href="@{/projects}" class="btn">View Projects</a>
+            <a th:href="@{/contact}" class="btn btn-outline">Contact Me</a>
+        </div>
+    </section>
+
+</main>
+<!-- Footer -->
+<div th:replace="fragments/footer :: footer"></div>
+</body>
+</html>

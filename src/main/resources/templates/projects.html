@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="eng">
+<head>
+    <meta charset="UTF-8">
+    <title>Projects</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+<div th:replace="fragments/header :: header"></div>
+<main>
+    <h1>My Projects</h1>
+    <div class="projects-container">
+        <div class="project-card">
+            <h3>Personal Portfolio Website</h3>
+            <p class="project-desc">
+                Designed and developed a responsive personal portfolio <br> using Spring Boot
+                and Thymeleaf to showcase projects<br> and professional experience.
+            </p>
+            <div class="tech-tags">
+                <span>Java</span>
+                <span>Spring Boot</span>
+                <span>Thymeleaf</span>
+            </div>
+        </div>
+        <div class="project-card">
+            <h3>Student Management System (CRUD)</h3>
+
+            <p class="project-desc">
+                Developed a CRUD-based backend application to manage <br> student records
+                using layered architecture.
+            </p>
+
+            <div class="tech-tags">
+                <span>Java</span>
+                <span>Spring Boot</span>
+                <span>JDBC</span>
+            </div>
+
+        </div>
+        <div class="project-card">
+            <h3>RESTful API Service</h3>
+
+            <p class="project-desc">
+                Built RESTful APIs following best practices with controller,<br>
+                service, and repository layers.
+            </p>
+
+            <div class="tech-tags">
+                <span>Java</span>
+                <span>Spring Boot</span>
+                <span>REST</span>
+            </div>
+
+        </div>
+    </div>
+</main>
+<div th:replace="fragments/footer :: footer"></div>
+</body>
+</html>
